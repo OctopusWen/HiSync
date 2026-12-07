@@ -6,10 +6,13 @@ This work is accepted at **CHI 2026**.
 
 Dataset page: <https://huggingface.co/datasets/Octopus1/HiSync>
 
+ACM DL paper: <https://dl.acm.org/doi/full/10.1145/3772318.3790345>
+
 arXiv preprint: <https://arxiv.org/abs/2603.11809>
 
 ## News
 
+- 2026/12/07 Paper is now available on [ACM DL](https://dl.acm.org/doi/full/10.1145/3772318.3790345).
 - 2026/04/15 HiSync will be presented at CCIB, P1 - Room 116.
 - 2026/03/16 Dataset is now fully published and publicly available. 
 - 2026/03/13 Paper posted on arXiv and dataset released on Hugging Face.
