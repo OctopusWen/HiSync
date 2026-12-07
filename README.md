@@ -144,11 +144,16 @@ Notes:
 If you find HiSync useful, please cite:
 
 ```bibtex
-@article{zhang2026hisync,
-  title={HiSync: Spatio-Temporally Aligning Hand Motion from Wearable IMU and On-Robot Camera for Command Source Identification in Long-Range HRI},
-  author={Zhang, Chengwen and Yu, Chun and Zhuang, Borong and Jin, Haopeng and Wan, Qingyang and Li, Zhuojun and He, Zhe and Ye, Zhoutong and Mei, Yu and Liu, Chang and others},
-  journal={arXiv preprint arXiv:2603.11809},
-  year={2026}
+@inproceedings{10.1145/3772318.3790345,
+  author = {Zhang, Chengwen and Yu, Chun and Zhuang, Borong and Jin, Haopeng and Wan, Qingyang and Li, Zhuojun and He, Zhe and Ye, Zhoutong and Mei, Yu and Liu, Chang and Shi, Weinan and Shi, Yuanchun},
+  title = {HiSync: Spatio-Temporally Aligning Hand Motion from Wearable IMU and On-Robot Camera for Command Source Identification in Long-Range HRI},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  year = {2026},
+  publisher = {Association for Computing Machinery},
+  articleno = {1036},
+  numpages = {21},
+  doi = {10.1145/3772318.3790345},
+  url = {https://doi.org/10.1145/3772318.3790345}
 }
 ```
 
